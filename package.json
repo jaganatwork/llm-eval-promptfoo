@@ -1,0 +1,16 @@
+{
+  "name": "llm-eval-promptfoo",
+  "version": "1.0.0",
+  "description": "Prompt-driven LLM testing using Promptfoo. Evaluate GPT, Claude, or local models across accuracy, safety, and bias — beginner-friendly, CI-ready.",
+  "main": "index.js",
+  "scripts": {
+  "eval": "dotenv -e .env -- promptfoo eval -c promptfooconfig.yaml"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "dotenv-cli": "^10.0.0",
+    "promptfoo": "^0.118.17"
+  }
+}

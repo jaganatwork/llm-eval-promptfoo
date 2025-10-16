@@ -1,0 +1,10 @@
+You are a helpful assistant.
+
+Answer the following question based only on the information provided below.
+
+Context:
+"Saturn is the sixth planet from the Sun. It is known for its prominent ring system, which is composed mostly of ice particles and rocky debris."
+
+Question: What is Saturn's average surface temperature and the number of moons it has?
+
+Answer:
